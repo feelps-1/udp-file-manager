@@ -1,0 +1,7 @@
+*
+!.gitignore
+!server.py
+!client_core.py
+!client_gui.py 
+!README.md
+!requirements.txt
